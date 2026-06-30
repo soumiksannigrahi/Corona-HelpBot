@@ -1,0 +1,433 @@
+{
+    "intents": [
+        {
+            "tag": "greeting",
+            "patterns": [
+                "Hi",
+                "Hello",
+                "Hey",
+                "How are you",
+                "Is anyone there?",
+                "Good day",
+                "What's up",
+                "Hola",
+                "Hi there"
+            ],
+            "responses": [
+                "Hello! I'm the Corona HelpBot. Ask me anything about COVID-19.",
+                "Hi there! I can help you with information about coronavirus. What would you like to know?",
+                "Hey! I'm here to answer your COVID-19 questions based on WHO guidelines.",
+                "Good day! How can I help you with coronavirus information today?"
+            ]
+        },
+        {
+            "tag": "goodbye",
+            "patterns": [
+                "Bye",
+                "See you later",
+                "Goodbye",
+                "Thanks bye",
+                "Thank you bye",
+                "See ya",
+                "Take care"
+            ],
+            "responses": [
+                "Goodbye! Stay safe and healthy!",
+                "See you later! Remember to wash your hands frequently.",
+                "Bye! Take care and follow WHO guidelines to stay safe.",
+                "Stay safe! Feel free to come back if you have more questions."
+            ]
+        },
+        {
+            "tag": "thanks",
+            "patterns": [
+                "Thanks",
+                "Thank you",
+                "That's helpful",
+                "Thanks a lot",
+                "Thank you so much",
+                "Appreciate it"
+            ],
+            "responses": [
+                "You're welcome! Stay informed and stay safe.",
+                "Happy to help! Let me know if you have more questions.",
+                "Anytime! Your health and safety matter.",
+                "Glad I could help! Don't hesitate to ask more."
+            ]
+        },
+        {
+            "tag": "what_is_corona",
+            "patterns": [
+                "What is coronavirus",
+                "What is COVID-19",
+                "What is corona",
+                "Tell me about coronavirus",
+                "What is this virus",
+                "What is SARS-CoV-2",
+                "Define coronavirus",
+                "Explain COVID-19",
+                "What does COVID-19 mean",
+                "What is the corona virus disease"
+            ],
+            "responses": [
+                "COVID-19 is an infectious disease caused by the most recently discovered coronavirus (SARS-CoV-2). This new virus and disease were unknown before the outbreak began in Wuhan, China, in December 2019. Coronaviruses are a large family of viruses which may cause illness in animals or humans. In humans, several coronaviruses are known to cause respiratory infections ranging from the common cold to more severe diseases such as Middle East Respiratory Syndrome (MERS) and Severe Acute Respiratory Syndrome (SARS).",
+                "Coronavirus disease (COVID-19) is an infectious disease caused by the SARS-CoV-2 virus. It was first identified in December 2019 in Wuhan, China and has since spread globally. The virus primarily affects the respiratory system and can cause mild to severe illness."
+            ]
+        },
+        {
+            "tag": "symptoms",
+            "patterns": [
+                "What are the symptoms of COVID-19",
+                "What are the symptoms",
+                "COVID symptoms",
+                "Corona symptoms",
+                "How do I know if I have COVID",
+                "Signs of coronavirus",
+                "What happens when you get corona",
+                "Symptoms of corona virus",
+                "What does COVID feel like",
+                "How to tell if I have coronavirus"
+            ],
+            "responses": [
+                "The most common symptoms of COVID-19 are fever, tiredness, and dry cough. Some patients may have aches and pains, nasal congestion, runny nose, sore throat, or diarrhoea. These symptoms are usually mild and begin gradually. Some people become infected but don't develop any symptoms and don't feel unwell. Most people (about 80%) recover from the disease without needing special treatment. Around 1 out of every 6 people who gets COVID-19 becomes seriously ill and develops difficulty breathing.",
+                "Common symptoms include fever, dry cough, and tiredness. Less common symptoms include aches and pains, sore throat, diarrhoea, conjunctivitis, headache, loss of taste or smell, and a rash on the skin. Serious symptoms include difficulty breathing, chest pain, and loss of speech or movement. Seek immediate medical attention if you have serious symptoms."
+            ]
+        },
+        {
+            "tag": "spread",
+            "patterns": [
+                "How does coronavirus spread",
+                "How does COVID-19 spread",
+                "How is corona transmitted",
+                "How do you catch coronavirus",
+                "Is coronavirus airborne",
+                "Can COVID spread through air",
+                "How is COVID transmitted",
+                "How does the virus spread",
+                "Can I catch COVID from someone",
+                "Is corona contagious",
+                "How contagious is COVID"
+            ],
+            "responses": [
+                "The virus that causes COVID-19 spreads mainly through droplets produced when an infected person coughs, sneezes, or speaks. These droplets are too heavy to hang in the air and quickly fall on floors or surfaces. You can be infected by breathing in the virus if you are within 1 metre of a person who has COVID-19, or by touching a contaminated surface and then touching your eyes, nose, or mouth before washing your hands.",
+                "COVID-19 spreads primarily from person to person through small droplets from the nose or mouth, which are expelled when a person with COVID-19 coughs, sneezes, speaks, sings, or breathes. These droplets can be inhaled or can land on surfaces that others may touch. The virus can also spread in poorly ventilated and/or crowded indoor settings through aerosols."
+            ]
+        },
+        {
+            "tag": "prevention",
+            "patterns": [
+                "How to prevent coronavirus",
+                "How to protect myself from COVID",
+                "How can I avoid getting corona",
+                "Prevention of coronavirus",
+                "How to stay safe from COVID",
+                "What precautions should I take",
+                "How to protect my family from corona",
+                "Safety measures for COVID",
+                "How to prevent COVID-19",
+                "What should I do to not get corona"
+            ],
+            "responses": [
+                "To prevent COVID-19: 1) Wash your hands regularly with soap and water, or clean them with alcohol-based hand rub. 2) Maintain at least 1 metre distance between you and others. 3) Avoid going to crowded places. 4) Avoid touching your eyes, nose and mouth. 5) Cover your nose and mouth with your bent elbow or a tissue when you cough or sneeze. 6) Stay home if you feel unwell. 7) If you have a fever, cough and difficulty breathing, seek medical attention. 8) Wear a mask when physical distancing is not possible. 9) Get vaccinated when it is your turn.",
+                "WHO recommends the following to prevent infection: Clean your hands often using soap and water or alcohol-based hand rub. Maintain a safe distance from anyone who is coughing or sneezing. Wear a mask when physical distancing is not possible. Don't touch your eyes, nose or mouth. Cover your nose and mouth with your bent elbow or a tissue when you cough or sneeze. Stay home if you feel unwell. Get vaccinated when vaccines are available to you."
+            ]
+        },
+        {
+            "tag": "treatment",
+            "patterns": [
+                "What is the treatment for COVID-19",
+                "How is coronavirus treated",
+                "Is there a cure for COVID",
+                "Can COVID be cured",
+                "What medicine should I take for corona",
+                "Treatment for corona",
+                "How to treat coronavirus",
+                "Is there medicine for COVID",
+                "What drugs work against COVID",
+                "Cure for coronavirus"
+            ],
+            "responses": [
+                "While some western, traditional or home remedies may provide comfort and alleviate symptoms of COVID-19, there is no evidence that current medicine can prevent or cure the disease. WHO does not recommend self-medication with any medicines, including antibiotics, as a prevention or cure for COVID-19. However, there are several ongoing clinical trials that include both western and traditional medicines. WHO is coordinating efforts to develop vaccines and medicines to prevent and treat COVID-19.",
+                "Most people with COVID-19 recover with supportive care such as rest, fluids, and fever-reducing medication. If you have mild symptoms, manage them at home. Seek medical care if you have difficulty breathing, persistent chest pain, confusion, or bluish lips. WHO recommends seeking medical advice before taking any medication. Vaccines are the best tool to prevent severe disease."
+            ]
+        },
+        {
+            "tag": "mask",
+            "patterns": [
+                "Should I wear a mask",
+                "Do masks help against corona",
+                "When should I wear a mask",
+                "What type of mask should I use",
+                "Are masks effective against COVID",
+                "How to use a mask properly",
+                "Should I use N95 mask",
+                "Do I need a face mask",
+                "Can masks prevent COVID",
+                "Mask guidelines for COVID"
+            ],
+            "responses": [
+                "Masks should be used as part of a comprehensive strategy of measures to suppress transmission and save lives. The use of a mask alone is not sufficient to provide an adequate level of protection against COVID-19. If masks are worn, best practices should be followed on how to wear, remove, and dispose of them and on hand hygiene after removal. WHO advises the use of masks as part of a comprehensive package of prevention and control measures.",
+                "WHO recommends wearing a mask in the following situations: When you can't maintain physical distance, especially indoors. In crowded settings. When visiting people at higher risk. How to wear a mask properly: Clean your hands before putting on the mask. Cover your nose, mouth and chin. When you take off the mask, store it in a clean plastic bag. Wash fabric masks daily. Don't use masks with valves."
+            ]
+        },
+        {
+            "tag": "quarantine",
+            "patterns": [
+                "What is quarantine",
+                "How long should I quarantine",
+                "What to do if I have COVID",
+                "Should I self-isolate",
+                "How long is the quarantine period",
+                "What is self-isolation",
+                "When should I quarantine",
+                "Isolation period for COVID",
+                "What to do if I test positive",
+                "How long to isolate with COVID"
+            ],
+            "responses": [
+                "Quarantine is used for anyone who is a contact of someone infected with the SARS-CoV-2 virus. Quarantine means restricting activities or separating people who are not ill themselves but may have been exposed to COVID-19. The purpose is to prevent spread of the disease at the time when people just develop symptoms. Self-isolation means isolating yourself when you have symptoms of COVID-19 or have tested positive, even if you have no symptoms. If you develop symptoms, seek medical care immediately.",
+                "If you have been exposed to someone with COVID-19, you should quarantine. This means staying away from others and monitoring yourself for symptoms. If you test positive or develop symptoms, self-isolate immediately: stay in a separate room, use a separate bathroom if possible, wear a mask around others, clean surfaces frequently, and monitor your symptoms. Seek medical care if symptoms worsen."
+            ]
+        },
+        {
+            "tag": "testing",
+            "patterns": [
+                "How to get tested for COVID",
+                "What is the COVID test",
+                "How does COVID testing work",
+                "Where can I get tested for corona",
+                "What types of COVID tests are there",
+                "Should I get tested for COVID",
+                "How accurate are COVID tests",
+                "PCR test for COVID",
+                "Rapid test for COVID",
+                "When should I get tested"
+            ],
+            "responses": [
+                "There are two main types of tests for COVID-19: 1) Molecular tests (such as PCR tests) detect the virus's genetic material and are considered the gold standard for diagnosing active infection. 2) Rapid antigen tests detect specific proteins from the virus and provide results in 15-30 minutes. WHO recommends testing for all people with symptoms of COVID-19. Contact your local health authority for information on where and how to get tested in your area.",
+                "You should get tested if you have symptoms of COVID-19, have been in close contact with a confirmed case, or have been asked to get tested by your healthcare provider. PCR tests are the most accurate but take longer for results. Rapid antigen tests are faster but may be less accurate. A negative test does not mean you cannot get infected later, so continue to follow preventive measures."
+            ]
+        },
+        {
+            "tag": "vaccine",
+            "patterns": [
+                "Is there a vaccine for COVID",
+                "COVID vaccine",
+                "Are COVID vaccines safe",
+                "Which vaccine should I take",
+                "How do COVID vaccines work",
+                "Should I get vaccinated",
+                "Vaccine for coronavirus",
+                "When can I get vaccinated",
+                "Are vaccines effective against COVID",
+                "Do vaccines work against new variants",
+                "COVID vaccination"
+            ],
+            "responses": [
+                "Several COVID-19 vaccines have been authorized for use globally. WHO has listed multiple vaccines for emergency use. All WHO-approved vaccines have been rigorously tested and found to be safe and effective. Vaccines are the best tool we have to protect against COVID-19, reduce severe disease, and save lives. WHO recommends that all eligible people get vaccinated as soon as possible. Talk to your healthcare provider about which vaccine is available to you.",
+                "COVID-19 vaccines teach your immune system how to recognize and fight the virus. They have been shown to be safe and effective in large clinical trials and real-world use. While vaccinated people can still get infected, vaccines significantly reduce the risk of severe illness, hospitalization, and death. Booster doses may be recommended to maintain protection over time. WHO recommends getting vaccinated when it is your turn."
+            ]
+        },
+        {
+            "tag": "risk_groups",
+            "patterns": [
+                "Who is at higher risk",
+                "Who is most at risk from COVID",
+                "Are older people at more risk",
+                "Risk groups for coronavirus",
+                "Who is vulnerable to COVID",
+                "Are people with health conditions at risk",
+                "High risk groups for COVID",
+                "Who gets severely ill from corona",
+                "Is COVID dangerous for elderly",
+                "Who should be extra careful"
+            ],
+            "responses": [
+                "People of all ages can be infected by the coronavirus. Older people and people with pre-existing medical conditions such as asthma, diabetes, heart disease, hypertension, and cancer appear to be more vulnerable to becoming seriously ill with the virus. People over 60 years of age, and those with underlying medical conditions are at higher risk of developing severe disease. WHO advises people in these categories to take extra precautions.",
+                "While COVID-19 can affect anyone, certain groups are at higher risk of severe illness: people aged 60 and over, people with underlying health conditions (cardiovascular disease, diabetes, chronic respiratory disease, cancer, immunocompromised conditions), pregnant women, and unvaccinated individuals. These groups should take additional precautions and prioritize vaccination."
+            ]
+        },
+        {
+            "tag": "mortality",
+            "patterns": [
+                "What is the death rate of COVID",
+                "How deadly is coronavirus",
+                "Can you die from COVID",
+                "What is the mortality rate",
+                "How many people die from corona",
+                "Is COVID lethal",
+                "Fatality rate of COVID-19",
+                "How dangerous is coronavirus",
+                "Death toll of COVID"
+            ],
+            "responses": [
+                "The mortality rate of COVID-19 varies by age group, underlying health conditions, and access to healthcare. While most people (about 80%) recover without needing hospitalization, approximately 15% become seriously ill requiring oxygen, and 5% become critically ill. The overall case fatality ratio has varied across countries and over time. Vaccination significantly reduces the risk of death from COVID-19. WHO recommends following preventive measures and getting vaccinated.",
+                "COVID-19 can be fatal, but the vast majority of infected people recover. The risk of death increases with age and pre-existing medical conditions. Early access to medical care and vaccination greatly improve survival rates. The case fatality rate has decreased over time due to better treatments, vaccinations, and healthcare capacity."
+            ]
+        },
+        {
+            "tag": "travel",
+            "patterns": [
+                "Is it safe to travel during COVID",
+                "Travel restrictions for COVID",
+                "Can I travel during coronavirus",
+                "Should I cancel my travel plans",
+                "Travel advisory for COVID",
+                "Is flying safe during corona",
+                "International travel during COVID",
+                "Travel guidelines during pandemic",
+                "Can I fly during COVID"
+            ],
+            "responses": [
+                "WHO advises travellers to follow local and national guidelines. If you must travel: check the restrictions and requirements at your destination, follow preventive measures during travel (wear masks, maintain hand hygiene, keep physical distance), monitor your health for 14 days after travel, and follow local testing and quarantine requirements. Avoid travelling if you feel unwell or have been in contact with a confirmed case.",
+                "Travel during COVID-19 carries additional risks. WHO recommends checking travel advisories, following mask and hygiene guidelines during travel, getting vaccinated before travelling, and being aware of local regulations at your destination. If you develop symptoms during or after travel, seek medical care and inform healthcare providers about your recent travel history."
+            ]
+        },
+        {
+            "tag": "pregnancy",
+            "patterns": [
+                "Is COVID dangerous for pregnant women",
+                "Can COVID affect pregnancy",
+                "Pregnant and coronavirus",
+                "Should pregnant women worry about COVID",
+                "COVID risk during pregnancy",
+                "Can COVID harm the baby",
+                "Pregnancy and coronavirus"
+            ],
+            "responses": [
+                "Research is still ongoing to understand the impact of COVID-19 on pregnant women. According to WHO, pregnant women with COVID-19 appear to be more likely to develop severe illness compared to non-pregnant women. Pregnant women and recently pregnant women who are older, overweight, or have pre-existing conditions appear to be at increased risk. WHO recommends that pregnant women take the same precautions as others to avoid infection and consult their healthcare provider for advice on vaccination.",
+                "Pregnant women can get COVID-19 and may be at increased risk of severe illness. WHO recommends that pregnant women follow preventive measures, attend regular prenatal check-ups, and discuss vaccination with their healthcare provider. If you are pregnant and develop symptoms of COVID-19, contact your healthcare provider immediately."
+            ]
+        },
+        {
+            "tag": "children",
+            "patterns": [
+                "Can children get COVID",
+                "Is COVID dangerous for children",
+                "Are kids at risk of coronavirus",
+                "Children and coronavirus",
+                "How does COVID affect children",
+                "COVID in kids",
+                "Should children wear masks",
+                "Are children safe from COVID"
+            ],
+            "responses": [
+                "Children of all ages can get COVID-19. While children generally have milder illness compared to adults, some children can become seriously ill. A rare but serious condition called Multisystem Inflammatory Syndrome in Children (MIS-C) has been reported in some children. WHO recommends that children follow the same preventive measures as adults, including hand hygiene and wearing masks where recommended for their age group.",
+                "Children can be infected with COVID-19, though they tend to have milder symptoms than adults. However, they can still spread the virus to others. WHO recommends that children maintain hand hygiene, physical distancing where possible, and follow local guidelines on mask use. Children with underlying health conditions may be at higher risk of severe illness."
+            ]
+        },
+        {
+            "tag": "pets",
+            "patterns": [
+                "Can pets get COVID",
+                "Can animals spread coronavirus",
+                "Is my dog safe from COVID",
+                "Can cats get coronavirus",
+                "Should I worry about my pet",
+                "Pets and COVID-19",
+                "Can I catch COVID from animals"
+            ],
+            "responses": [
+                "Several animals that have been in contact with infected humans have tested positive for COVID-19, including cats, dogs, and mink. However, there is currently no evidence that animals play a significant role in spreading COVID-19 to humans. The virus mainly spreads through person-to-person transmission. WHO recommends that people who are sick with COVID-19 limit contact with their pets and other animals, just as they would with other people.",
+                "While some animals can be infected with SARS-CoV-2, the risk of animals spreading COVID-19 to people is considered low. The virus spreads mainly from person to person. If you have COVID-19, WHO recommends avoiding close contact with your pets. Practice good hygiene around animals and wash your hands after handling them."
+            ]
+        },
+        {
+            "tag": "antibiotics",
+            "patterns": [
+                "Do antibiotics work against COVID",
+                "Can antibiotics treat coronavirus",
+                "Should I take antibiotics for COVID",
+                "Antibiotics and COVID-19",
+                "Are antibiotics effective against corona",
+                "Can antibiotics prevent COVID"
+            ],
+            "responses": [
+                "No, antibiotics do not work against viruses. They only work on bacterial infections. COVID-19 is caused by a virus, so antibiotics do not work against it. Antibiotics should not be used as a means of prevention or treatment of COVID-19. They should only be used as directed by a physician to treat a bacterial co-infection. Misuse of antibiotics can lead to antibiotic resistance, which is a serious global health threat.",
+                "Antibiotics are ineffective against COVID-19 because antibiotics work against bacteria, not viruses. COVID-19 is caused by the SARS-CoV-2 virus. However, if a person hospitalized with COVID-19 develops a secondary bacterial infection, antibiotics may be prescribed by a doctor for that specific infection. Do not self-medicate with antibiotics."
+            ]
+        },
+        {
+            "tag": "recovery_time",
+            "patterns": [
+                "How long does it take to recover from COVID",
+                "Recovery time for coronavirus",
+                "When will I feel better after COVID",
+                "How long does COVID last",
+                "Duration of COVID illness",
+                "How long am I sick with corona",
+                "Recovery period for COVID-19",
+                "When does COVID go away"
+            ],
+            "responses": [
+                "The time from exposure to COVID-19 to the moment when symptoms begin is, on average, 5-6 days and can range from 1-14 days. On average, it takes 2 weeks to recover from mild cases and 3-6 weeks for severe cases. Some people may experience prolonged symptoms known as 'long COVID' even after the initial recovery. Recovery time varies depending on age, overall health, severity of illness, and whether the person was vaccinated.",
+                "Most people with mild COVID-19 recover within 1-2 weeks. People with severe illness may take 3-6 weeks or longer to recover. Some individuals experience ongoing symptoms for weeks or months after the acute illness (known as post-COVID conditions or long COVID). If your symptoms persist or worsen, consult your healthcare provider."
+            ]
+        },
+        {
+            "tag": "mental_health",
+            "patterns": [
+                "COVID and mental health",
+                "How to deal with stress during COVID",
+                "Mental health during pandemic",
+                "Anxiety about coronavirus",
+                "Depression during COVID lockdown",
+                "How to cope with COVID stress",
+                "Psychological effects of coronavirus",
+                "Mental health tips during pandemic"
+            ],
+            "responses": [
+                "The COVID-19 pandemic has had a significant impact on mental health worldwide. WHO recommends: 1) Maintain a routine and healthy lifestyle. 2) Limit exposure to news and social media if it causes stress. 3) Stay connected with friends and family through phone or video calls. 4) Be kind to yourself and others. 5) Seek professional help if feelings of distress persist. 6) Exercise regularly. 7) Avoid using alcohol, drugs, or tobacco to cope with emotions.",
+                "It's normal to feel stressed, anxious, or overwhelmed during the pandemic. WHO suggests maintaining social connections (even virtually), staying physically active, eating healthy, getting enough sleep, and limiting media consumption. If you are struggling with mental health, reach out to a healthcare professional or a mental health helpline in your area. You are not alone."
+            ]
+        },
+        {
+            "tag": "cleaning",
+            "patterns": [
+                "How to clean surfaces to kill COVID",
+                "Does cleaning help prevent COVID",
+                "What disinfectant kills coronavirus",
+                "How to disinfect my home",
+                "Surface cleaning for COVID",
+                "Can COVID live on surfaces",
+                "How long does COVID survive on surfaces",
+                "Cleaning tips for coronavirus"
+            ],
+            "responses": [
+                "The COVID-19 virus can survive on surfaces for hours to days depending on the type of surface. Clean and disinfect frequently touched surfaces daily. This includes tables, doorknobs, light switches, handles, desks, toilets, faucets, and sinks. Use household cleaning sprays or wipes that contain soap or detergent. For disinfection, use products containing at least 70% alcohol, or diluted household bleach solutions. Always wash your hands after cleaning.",
+                "Regular cleaning and disinfection of surfaces can help prevent the spread of COVID-19. WHO recommends cleaning frequently touched surfaces with soap and water first, then disinfecting with appropriate products. The virus can persist on different surfaces for varying periods: up to 72 hours on plastic and stainless steel, up to 24 hours on cardboard, and up to 4 hours on copper. Regular hand washing remains the most important preventive measure."
+            ]
+        },
+        {
+            "tag": "incubation",
+            "patterns": [
+                "What is the incubation period of COVID",
+                "How long before symptoms appear",
+                "Incubation period for coronavirus",
+                "When do COVID symptoms start",
+                "How long after exposure do symptoms show",
+                "Time between exposure and symptoms"
+            ],
+            "responses": [
+                "The incubation period for COVID-19, which is the time between exposure to the virus and symptom onset, is on average 5-6 days. However, it can range from 1 to 14 days. This is why WHO recommends that contacts of confirmed cases monitor their health for 14 days from the last day of contact. During the incubation period, a person may be able to spread the virus to others even before symptoms appear.",
+                "Most people develop symptoms of COVID-19 within 5-6 days of being exposed, but it can take anywhere from 1-14 days. Some people may be infectious before they develop symptoms (pre-symptomatic transmission) or may never develop symptoms at all (asymptomatic transmission). This is why preventive measures are important even when you feel well."
+            ]
+        },
+        {
+            "tag": "hand_washing",
+            "patterns": [
+                "How to wash hands properly",
+                "Hand washing technique for COVID",
+                "How long should I wash my hands",
+                "Is hand sanitizer effective against COVID",
+                "Hand hygiene for coronavirus",
+                "Proper hand washing steps",
+                "When should I wash my hands"
+            ],
+            "responses": [
+                "WHO recommends washing your hands frequently and thoroughly with soap and water for at least 20 seconds, especially: after being in public, after blowing your nose, coughing, or sneezing, before eating, after using the toilet, and after touching surfaces outside your home. The steps are: wet hands, apply soap, rub palms together, interlace fingers, rub backs of hands, rub thumbs, rub fingertips, rinse and dry. If soap and water are not available, use a hand sanitizer with at least 60% alcohol.",
+                "Proper hand washing is one of the most effective ways to prevent COVID-19. Wash with soap and water for at least 20 seconds. If unavailable, use an alcohol-based hand sanitizer (at least 60% alcohol). Key moments to wash hands: before eating, after coughing or sneezing, after being in public, before touching your face, and after using the restroom."
+            ]
+        }
+    ]
+}
